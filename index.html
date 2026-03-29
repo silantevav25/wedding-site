@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+  <section class="page hero">
+    <img src="photo.jpg" class="bg-img">
+    <div class="overlay">
+      <h1>Мы женимся</h1>
+      <p>22 августа 2026</p>
+      <button onclick="playMusic()">Включить музыку</button>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>ЗАГС Адмиралтейского района</h2>
+    <p>Адрес: 1-я Красноармейская, 6 лит.Б</p>
+    <a href="https://yandex.ru/maps/?text=1-я%20Красноармейская%206%20лит.Б"
+       target="_blank" class="btn">КАК ДОБРАТЬСЯ</a>
+  </section>
+
+  <section class="page">
+    <h2>Банкетный зал "SEREBRO"</h2>
+    <p>Санкт-Петербург, Греческий проспект, 12</p>
+    <a href="https://yandex.ru/maps/?text=Греческий%20проспект%2012"
+       target="_blank" class="btn">КАК ДОБРАТЬСЯ</a>
+  </section>
+
+  <section class="page">
+    <h2>Ваши предпочтения по алкоголю</h2>
+    <form class="alcohol-form">
+      <label><input type="checkbox"> Вино красное</label>
+      <label><input type="checkbox"> Вино белое</label>
+      <label><input type="checkbox"> Шампанское</label>
+      <label><input type="checkbox"> Водка</label>
+      <label><input type="checkbox"> Виски</label>
+      <label><input type="checkbox"> Коньяк</label>
+      <label><input type="checkbox"> Ром</label>
+      <label><input type="checkbox"> Без алкоголя</label>
+    </form>
+  </section>
+
+  <section class="page">
+    <h2>Дорогие гости!</h2>
+    <p class="invite-text">
+      Мы с огромной радостью приглашаем вас разделить с нами
+      самый важный и счастливый день нашей жизни.
+      <br><br>
+      Ваше присутствие сделает этот день по-настоящему особенным.
+      Мы будем ждать вас с любовью, улыбками и теплом!
+      <br><br>
+      До скорой встречи ❤️
+    </p>
+  </section>
+
+  <section class="page">
+    <h2>До свадьбы осталось:</h2>
+    <div id="timer"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  overflow-x: hidden;
+  background: black;
+  color: white;
+}
+
+.container {
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100vh;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  scroll-snap-align: start;
+  padding: 40px;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero {
+  position: relative;
+}
+
+.bg-img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.7);
+}
+
+.overlay {
+  text-align: center;
+}
+
+h1 {
+  font-size: 60px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 20px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 15px 30px;
+  border: 1px solid white;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+.alcohol-form {
+  display: grid;
+  gap: 10px;
+}
+
+#timer {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
